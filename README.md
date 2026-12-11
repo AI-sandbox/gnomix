@@ -8,6 +8,8 @@
 
 <br>
 
+Gnomix is the most accurate, fastest, lowest memory usage local ancestry inference method: an order of magnitude faster than FLARE and RFMix with two orders of magnitude less memory usage.
+![Gnomix performance](https://github.com/AI-sandbox/gnomix/blob/main/doc/fig/performance.jpg)
 
 ![Visualization of the process](https://github.com/AI-sandbox/gnomix/blob/main/doc/fig/gnomix_diagram.png)
 
