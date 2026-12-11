@@ -11,8 +11,6 @@
 Gnomix is the most accurate, fastest, lowest memory usage local ancestry inference method: over an order of magnitude faster than FLARE and RFMix and over an order of magnitude less memory usage.
 ![Gnomix performance](https://github.com/AI-sandbox/gnomix/blob/main/doc/fig/performance.jpg)
 
-![Visualization of the process](https://github.com/AI-sandbox/gnomix/blob/main/doc/fig/gnomix_diagram.png)
-
 This repository includes a Python implementation of Gnomix, a fast, scalable, and accurate local ancestry method. See [demo](demo.ipynb).
 
 Gnomix can be used in two ways:
@@ -21,6 +19,8 @@ Gnomix can be used in two ways:
 - loading a pre-trained Gnomix model (see **Pre-Trained Models** below)
 
 In both cases the models are used to infer local ancestry on provided query data that has already been phased (using a program like beagle, shapeit, or eagle) and pre-processed to have the same sites as the reference training samples on the same strand, or if a pre-trained model is used instead see **Pre-Trained Models** below for requirements.
+
+![Visualization of the process](https://github.com/AI-sandbox/gnomix/blob/main/doc/fig/gnomix_diagram.png)
 
 ## Installation and Dependencies
 
