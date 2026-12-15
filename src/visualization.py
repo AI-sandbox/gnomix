@@ -68,9 +68,13 @@ def plot_cm(cm, normalize=True, labels=None, figsize=(12,10), path=None):
         fig = sns.heatmap(df_cm, xticklabels=labels, yticklabels=labels,
                    annot=False, annot_kws={"size": 16}) # font size
     
-    plt.show()
     if path is not None:
+        # Save and release the figure. Calling plt.show() here blocks forever on
+        # GUI backends (e.g. macosx) in a non-interactive CLI run.
         fig.figure.savefig(path)
+        plt.close(fig.figure)
+    else:
+        plt.show()
 
     return fig
 
